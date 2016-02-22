@@ -8,7 +8,7 @@ The navigation options are describe below, with links to get more information on
 
 *  __[Dashboard](https://github.com/turnkey-commerce/go-ping-sites/wiki/Dashboard)__ - Shows the current status of the sites.
 *  __[Reports](https://github.com/turnkey-commerce/go-ping-sites/wiki/Reports)__ - Shows the Year-to-date (YTD) and monthly average reports.
-*  __Settings__ - Allows the administrator to perform administration functions such as add/edit of users, sites, and contacts.  This option is only available for users with the administrator role.
+*  __[Settings](https://github.com/turnkey-commerce/go-ping-sites/wiki/Settings)__ - Allows the administrator to perform administration functions such as add/edit of users, sites, and contacts.  This option is only available for users with the administrator role.
 *  __Profile__ - Allows the user to edit their password or email address.
 *  __Login__ - Access the login page to login to the site.
 *  __Logout__ - Logout from the site and clear the cookies.
