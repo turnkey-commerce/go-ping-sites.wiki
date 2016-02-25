@@ -6,7 +6,7 @@ The following actions are available, click on the links for more information abo
 * __[Site Details](#site-details)__ - The ![Info Icon](https://github.com/turnkey-commerce/go-ping-sites/blob/master/screenshots/info_icon.png) icon on the left of each row in the Sites table allows showing the detail about the site for the site shown in that row.
 * __[Edit Site](#edit-site)__ - The ![Edit Icon](https://github.com/turnkey-commerce/go-ping-sites/blob/master/screenshots/edit_icon.png) icon on the left of each row in the Sites table allows editing the site information for the site shown in that row.
 
-### Add Site
+###Add Site
 Clicking on the Add Site icon will bring up an edit form for the new site:  
 ![Settings - Add New Site](https://github.com/turnkey-commerce/go-ping-sites/blob/master/screenshots/settings-sites-add.png)  
 The form has the following fields that must be entered:
@@ -17,12 +17,12 @@ The form has the following fields that must be entered:
 * __Timeout (seconds)__ - The number of seconds that if the site doesn't respond it will be considered an unresponsive site.
 * __Assigned Contacts__ - Check the contacts that will receive notifications for status changes for the site. If a contact is not in this list they can be added in the Settings - Contacts page and then assigned to the site in the Edit Site page.
 
-### Site Details
+###Site Details
 Clicking on the Site Info icon will bring up a details view of the site
 ![Settings - Site Details](https://github.com/turnkey-commerce/go-ping-sites/blob/master/screenshots/settings-site-details.png)  
 This shows the details about the site with fields as described above.
 
-### Edit Site
+###Edit Site
 Clicking on the Edit Site icon will bring up a similar edit form for an existing site:  
 ![Settings - Edit Site](https://github.com/turnkey-commerce/go-ping-sites/blob/master/screenshots/settings-sites-edit.png)  
 The form has the same fields as described above for the new site case.  
