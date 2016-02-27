@@ -10,4 +10,6 @@ And the report page provides a report of the year-to-date and monthly history of
 
 ![Go Ping Sites Report](https://github.com/turnkey-commerce/go-ping-sites/blob/master/screenshots/report.png)
 
+For more information on how to use the site please refer to the [[User Guide|User-Guide]].
 
+For more information on how to build the application please refer to the [README](https://github.com/turnkey-commerce/go-ping-sites/blob/master/README.md).
