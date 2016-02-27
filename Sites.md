@@ -1,10 +1,10 @@
 # Add/Edit Sites
 The **Settings** page shows a list of the sites that are available and allows to add new sites and show details or edit existing sites:  
 ![Settings List of Sites](https://github.com/turnkey-commerce/go-ping-sites/blob/master/screenshots/settings.png)  
-The following actions are available, click on the links for more information about each option:
-* __[Add Site](#add-site)__ - The ![Plus Icon](https://github.com/turnkey-commerce/go-ping-sites/blob/master/screenshots/plus_icon.png) icon on the top left of the Sites table allows adding new sites to be monitored.
-* __[Site Details](#site-details)__ - The ![Info Icon](https://github.com/turnkey-commerce/go-ping-sites/blob/master/screenshots/info_icon.png) icon on the left of each row in the Sites table allows showing the detail about the site for the site shown in that row.
-* __[Edit Site](#edit-site)__ - The ![Edit Icon](https://github.com/turnkey-commerce/go-ping-sites/blob/master/screenshots/edit_icon.png) icon on the left of each row in the Sites table allows editing the site information for the site shown in that row.
+The following actions are available and the details for each action are described on this page:
+* __Add Site__ - The ![Plus Icon](https://github.com/turnkey-commerce/go-ping-sites/blob/master/screenshots/plus_icon.png) icon on the top left of the Sites table allows adding new sites to be monitored.
+* __Site Details__ - The ![Info Icon](https://github.com/turnkey-commerce/go-ping-sites/blob/master/screenshots/info_icon.png) icon on the left of each row in the Sites table allows showing the detail about the site for the site shown in that row.
+* __Edit Site__ - The ![Edit Icon](https://github.com/turnkey-commerce/go-ping-sites/blob/master/screenshots/edit_icon.png) icon on the left of each row in the Sites table allows editing the site information for the site shown in that row.
 
 ###Add Site
 Clicking on the Add Site icon will bring up an edit form for the new site:  
