@@ -15,3 +15,5 @@ Perform the following steps to install the application:
   ```
 9. Go to the website at localhost:8000 and login as user **admin** with the password **adminpassword**.
 10. Go to the **Profile** tab and change the admin password.
+
+For further information on deploying the application with a web server please refer to [Deployment](Deployment)
