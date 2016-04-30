@@ -22,3 +22,5 @@ The form has similar fields as described above for the new user case:
 * __Password__ - A new password should only be entered if it is meant to be changed, otherwise leave blank to keep it the same. The password must be at least 6 characters in length if it is provided.
 * __Email__ - The email address of the new user.
 * __Role__ - The role of the user. See description above for more details.
+
+[<< Back to Settings](Settings)
