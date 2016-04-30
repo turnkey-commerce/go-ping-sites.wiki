@@ -6,3 +6,5 @@ The following actions are available, click on the links for more information abo
 * __[[Add Site|Sites#add-site]]__ - The ![Plus Icon](https://github.com/turnkey-commerce/go-ping-sites/blob/master/screenshots/plus_icon.png) icon on the top left of the Sites table allows to add new sites to be monitored.
 * __[[Site Info|Sites#site-details]]__ - The ![Info Icon](https://github.com/turnkey-commerce/go-ping-sites/blob/master/screenshots/info_icon.png) icon on the left of each row in the Sites table allows to show detailed information about the site shown in that row.
 * __[[Edit Site|Sites#edit-site]]__ - The ![Edit Icon](https://github.com/turnkey-commerce/go-ping-sites/blob/master/screenshots/edit_icon.png) icon on the left of each row in the Sites table allows to edit the settings for the site shown in that row, and assign contacts that will be notified upon changes in status for the site.
+
+[<< Back to User Guide](User-guide)
