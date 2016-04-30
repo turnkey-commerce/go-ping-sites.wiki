@@ -9,3 +9,5 @@ The column labeled **Since** indicates how long the site has been in the current
 The **Last Checked** column indicates how long ago the site was last pinged. 
 
 The page will be refreshed automatically on 30-second intervals and the last time the page was refreshed is shown at the bottom of the page.
+
+[<< Back to User Guide](User-guide)
