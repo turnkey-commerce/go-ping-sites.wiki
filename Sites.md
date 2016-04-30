@@ -25,4 +25,6 @@ This shows the details about the site with fields as described above.
 ###Edit Site<span id="edit-site"></span>
 Clicking on the Edit Site icon will bring up a similar edit form for an existing site:  
 ![Settings - Edit Site](https://github.com/turnkey-commerce/go-ping-sites/blob/master/screenshots/settings-sites-edit.png)  
-The form has the same fields as described above for the new site case.  
+The form has the same fields as described above for the new site case.
+
+[<< Back to Settings](Settings)
