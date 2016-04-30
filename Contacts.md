@@ -18,4 +18,6 @@ The form has the following fields that must be entered:
 ### Edit Contact
 Clicking on the Edit Contact icon will bring up a similar edit form for an existing contact:  
 ![Settings - Edit Contact](https://github.com/turnkey-commerce/go-ping-sites/blob/master/screenshots/settings-contacts-edit.png)  
-The form has the same fields as described above for the new contact case.  
+The form has the same fields as described above for the new contact case.
+
+[<< Back to Settings](Settings)
