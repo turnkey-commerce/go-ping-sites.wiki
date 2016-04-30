@@ -10,7 +10,7 @@ Apache and NGINX are good options for serving the website and the app can also s
 
 ```
 yourwebsite.com {
-    root /home/caddy/www/website.com
+    root /home/caddy/www/yourwebsite.com
 }
 
 gopingsites.yourwebsite.com {
