@@ -4,3 +4,5 @@ The **Login** page allows the user to login to the Go Ping Sites website and is 
 The following form fields are available:
 * __Username__ - Your user name that was assigned when your account was created.
 * __Password__ - Your current password.
+
+[<< Back to User Guide](User-guide)
