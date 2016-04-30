@@ -10,5 +10,8 @@ Perform the following steps to install the application:
 6. Copy db-seed_sample.toml to db-seed.toml.
 7. Edit db-seed.toml to setup the initial sites to ping and contacts to notify about downtime. These can be edited later in the application website.
 8. Run the application.
+  ```
+  > go-ping-sites
+  ```
 9. Go to the website at localhost:8000 and login as user **admin** with the password **adminpassword**.
 10. Go to the **Profile** tab and change the admin password.
