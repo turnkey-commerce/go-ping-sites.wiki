@@ -7,3 +7,5 @@ For each site the report will show the **YTD Uptime %** and **YTD Average Respon
 * __YTD Average Response Time (ms)__ = The ratio of the sum of the response times and the total number of responses recorded, in milliseconds (ms).
 
 These calculations are also given for each month for the year in the table called **Monthly Data**.  The current month will show month-to-date figures.  This is useful for spotting trends such as changes in the average uptime or response time.
+
+[<< Back to User Guide](User-guide)
