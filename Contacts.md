@@ -15,6 +15,7 @@ The form has the following fields that must be entered:
 * __Email Active?__ - Check this box if the email should be sent for this user (some users might be text message only).
 * __Text Number__ - The phone number for the contact to receive text messages about site status changes.  It should be the full 11-digit number, e.g. 15125551235.
 * __Text Active?__ - Check this box if text messages should be sent for this user (some users might be email only).
+* __Assigned Contact to Sites__ - Check the sites that the contact will receive notifications for status changes.
 
 ### Edit Contact
 Clicking on the Edit Contact icon will bring up a similar edit form for an existing contact:  
