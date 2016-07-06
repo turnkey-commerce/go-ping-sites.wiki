@@ -25,6 +25,6 @@ The form has similar fields as described above for the new user case:
 * __Role__ - The role of the user. See description above for more details.
 
 ### Delete User
-Clicking on the Delete User icon will bring up a confirm screen to confirm whether the user should be removed from the website. The currently-logged-in user cannot be deleted.
+Clicking on the Delete User icon will bring up a confirm screen to confirm whether the user should be removed from the website. The currently-logged-in user cannot be deleted. This action cannot be undone.
 
 [<< Back to Settings](Settings)
