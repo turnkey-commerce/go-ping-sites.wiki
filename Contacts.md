@@ -4,6 +4,7 @@ The **Contacts** page allows the administrator to add/edit contacts that will re
 The following actions are available, click on the links for more information about each option:
 * __[Add Contact](#add-contact)__ - The ![Plus Icon](https://github.com/turnkey-commerce/go-ping-sites/blob/master/screenshots/plus_icon.png) icon on the top left of the Contacts table allows adding new contacts to the website.
 * __[Edit Contact](#edit-contact)__ - The ![Edit Icon](https://github.com/turnkey-commerce/go-ping-sites/blob/master/screenshots/edit_icon.png) icon on the left of each row in the Contacts table allows editing the contact information for the contact shown in that row.
+* __[Delete Contact](#delete-contact)__ - The ![Delete Icon](https://github.com/turnkey-commerce/go-ping-sites/blob/master/screenshots/delete_icon.png) icon on the left of each row in the Contacts table allows deleting the contact in that row.
 
 ### Add Contact
 Clicking on the Add Contact icon will bring up an edit form for the new contact:  
@@ -19,5 +20,8 @@ The form has the following fields that must be entered:
 Clicking on the Edit Contact icon will bring up a similar edit form for an existing contact:  
 ![Settings - Edit Contact](https://github.com/turnkey-commerce/go-ping-sites/blob/master/screenshots/settings-contacts-edit.png)  
 The form has the same fields as described above for the new contact case.
+
+### Delete Contact
+Clicking on the Delete Contact icon will bring up a confirm screen to confirm whether the contact should be removed from the website. This action cannot be undone.
 
 [<< Back to Settings](Settings)
