@@ -15,7 +15,7 @@ The form has the following fields that must be entered:
 * __Site Active?__ - Check this box if the site will be actively monitored. This is usually used for existing sites that will no longer be monitored.
 * __Ping Rate (seconds)__ - The rate at which the site will be pinged for availability, after the number of seconds that is entered between pings.
 * __Timeout (seconds)__ - The number of seconds that if the site doesn't respond it will be considered an unresponsive site.
-* __Assigned Contacts__ - Check the contacts that will receive notifications for status changes for the site. If a contact is not in this list they can be added in the Settings - Contacts page and then assigned to the site in the Edit Site page.
+* __Assigned Contacts__ - Check the contacts that will receive notifications for status changes for the site. If a contact is not in this list they can be added in the Settings - Contacts page and then assigned to the site on that page.
 
 ###Site Details
 Clicking on the Site Info icon will bring up a details view of the site
