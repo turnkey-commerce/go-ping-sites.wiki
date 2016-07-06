@@ -4,6 +4,7 @@ The **Users** page allows the administrator to add/edit users that have access t
 The following actions are available, click on the links for more information about each option:
 * __[Add User](#add-user)__ - The ![Plus Icon](https://github.com/turnkey-commerce/go-ping-sites/blob/master/screenshots/plus_icon.png) icon on the top left of the Users table allows adding new users to the website.
 * __[Edit User](#edit-user)__ - The ![Edit Icon](https://github.com/turnkey-commerce/go-ping-sites/blob/master/screenshots/edit_icon.png) icon on the left of each row in the Users table allows editing the settings for the user shown in that row.
+* __[Delete User](#delete-user)__ - The ![Delete Icon](https://github.com/turnkey-commerce/go-ping-sites/blob/master/screenshots/delete_icon.png) icon on the left of each row in the Users table allows deleting the user in that row.
 
 ### Add User
 Clicking on the Add User icon will bring up an edit form for the new user:  
@@ -22,5 +23,8 @@ The form has similar fields as described above for the new user case:
 * __Password__ - A new password should only be entered if it is meant to be changed, otherwise leave blank to keep it the same. The password must be at least 6 characters in length if it is provided.
 * __Email__ - The email address of the new user.
 * __Role__ - The role of the user. See description above for more details.
+
+### Delete User
+Clicking on the Delete User icon will bring up a confirm screen to confirm whether the user should be removed from the website. The currently-logged-in user cannot be deleted.
 
 [<< Back to Settings](Settings)
