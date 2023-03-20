@@ -9,10 +9,6 @@ There are many hosting options but if you don't already have one available it is
 Apache and NGINX are good options for serving the website and the app can also serve itself by configuring the port that is used (config.toml).  Since the application involves login it is recommended to set up a certificate for serving over https. The [Caddy web server](https://caddyserver.com/) can take care of this concern by automatically setting up a free https certificate. Following is an example caddyfile configuration for GoPingsites:
 
 ```
-yourwebsite.com {
-    root /home/caddy/www/yourwebsite.com
-}
-
 gopingsites.yourwebsite.com {
     proxy / localhost:8000
 }
