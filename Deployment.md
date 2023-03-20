@@ -17,9 +17,9 @@ gopingsites.yourwebsite.com {
 The proxy directive above redirects requests to the subdomain gopingsites to the GoPingSites application running on port 8000.
 
 ## Running as a Service
-It is recommended to run the GoPingSites application and Caddy web server (if applicable) as a service so that it will restart when the machine reboots. In the DigitalOcean and Caddy scenario described above I was able to use the Upstart System on an Ubuntu server as described in this article: [Keep Caddy Running](https://caddyserver.com/docs/running).  In the examples below the services are set up to run as less-privileged users (caddy and gopingsites) rather than the root user for improved security.
+It is recommended to run the GoPingSites application and Caddy web server (if applicable) as a service so that it will restart when the machine reboots. In the DigitalOcean and Caddy scenario described above I was able to use the systemd service on an Ubuntu server as described in this article: [Keep Caddy Running](https://caddyserver.com/docs/running).  In the examples below the services are set up to run as less-privileged users (caddy and gopingsites) rather than the root user for improved security.
 
-Below are the contents of the upstart configuration file **/etc/systemd/system/go-ping-sites.service** for running as a local user named **gopingsites**:
+Below are the contents of the systemd configuration file **/etc/systemd/system/go-ping-sites.service** for running as a local user named **gopingsites**:
 
 ```
 [Unit]
@@ -37,7 +37,7 @@ WantedBy=multi-user.target
 
 ```
 
-Below are the contents of the upstart configuration file **/etc/systemd/system/caddy.service** for running as a local user named **caddy**:
+Below are the contents of the systemd configuration file **/etc/systemd/system/caddy.service** for running as a local user named **caddy**:
 
 ```
 # caddy.service
