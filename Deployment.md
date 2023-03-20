@@ -72,5 +72,5 @@ sudo systemctl start caddy
 To make sure the lesser user can bind to port 80 to renew, etc:
 
 ```
-setcap 'cap_net_bind_service=+ep' /home/caddy/caddy
+setcap 'cap_net_bind_service=+ep' /usr/local/bin/caddy
 ```
