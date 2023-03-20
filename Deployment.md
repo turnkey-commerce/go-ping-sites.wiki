@@ -22,8 +22,9 @@ It is recommended to run the GoPingSites application and Caddy web server (if ap
 Below are the contents of the systemd configuration file **/etc/systemd/system/go-ping-sites.service** for running as a local user named **gopingsites**:
 
 ```
-[Unit]
 # go-ping-sites.service
+
+[Unit]
 Description=go-ping-sites
 
 [Service]
@@ -48,6 +49,7 @@ Documentation=https://caddyserver.com/docs/
 After=network.target
 
 [Service]
+User=caddy
 ExecStart=/usr/local/bin/caddy run --environ --config /etc/caddy/Caddyfile
 ExecReload=/usr/local/bin/caddy reload --config /etc/caddy/Caddyfile
 TimeoutStopSec=5s
