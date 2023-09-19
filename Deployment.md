@@ -64,12 +64,14 @@ WantedBy=multi-user.target
 
 ```
 
-After those have been setup, the services can be restarted with:
+After those have been setup, the services can be started with:
 
 ```
 sudo systemctl start go-ping-sites
 sudo systemctl start caddy
 ```
+
+Use the restart command if they ever have to be restarted.
 
 To make sure the lesser user can bind to port 80 to renew, etc:
 
